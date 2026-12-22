@@ -83,6 +83,18 @@ cross-validation and an independent test set.
 | SIFT | Random Forest | 62.35% | 62.10% | 62.09% |
 | SIFT | SVM | 57.35% | 59.20% | 59.15% |
 
+### Accuracy Comparison
+
+![Accuracy Comparison](results/accuracy_comparison.png)
+
+### Confusion Matrices
+
+![Confusion Matrices](results/confusion_matrices.png)
+
+### Misclassification Analysis
+
+![Misclassified Images](results/misclassified_images.png)
+
 ### Key Findings
 
 - HOG + Random Forest achieved the highest observed test accuracy
@@ -111,6 +123,10 @@ and Salt-and-Pepper noise.
 | Salt & Pepper | 5% | 67.5% | 65.0% |
 | Salt & Pepper | 10% | 64.7% | 61.4% |
 | Salt & Pepper | 20% | 58.9% | 62.5% |
+
+### Performance Under Noise
+
+![Noise Robustness](results/noise_robustness.png)
 
 LBP + SVM demonstrated greater resistance to Gaussian noise
 at the tested nonzero noise levels. Both approaches showed

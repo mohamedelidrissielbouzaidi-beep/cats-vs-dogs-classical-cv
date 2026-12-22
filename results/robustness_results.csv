@@ -1,0 +1,10 @@
+Noise,Level,LBP + SVM,HOG + RF
+Gaussian,0,0.706,0.713
+Gaussian,10,0.583,0.504
+Gaussian,20,0.548,0.501
+Gaussian,40,0.523,0.5
+Salt & Pepper,0,0.706,0.713
+Salt & Pepper,1,0.701,0.709
+Salt & Pepper,5,0.675,0.65
+Salt & Pepper,10,0.647,0.614
+Salt & Pepper,20,0.589,0.625
